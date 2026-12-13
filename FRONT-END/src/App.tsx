@@ -1,7 +1,7 @@
 const App = () => {
   return (
     <>
-    <p>Loris</p>
+    <p className="bg-red-500">Loris</p>
     </>
   )
 }
